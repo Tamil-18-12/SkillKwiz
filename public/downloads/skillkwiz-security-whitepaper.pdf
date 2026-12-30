@@ -1,0 +1,64 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /Resources << /Font << /F1 4 0 R >> >> /MediaBox [0 0 612 792] /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 774 >>
+stream
+BT
+/F1 18 Tf
+50 750 Td
+(SkillKwiz Security & Integrity Whitepaper) Tj
+/F1 11 Tf
+0 -28 Td
+(Secure Testing Environments & Candidate Authentication) Tj
+0 -18 Td
+() Tj
+0 -18 Td
+(Multi-Layer Verification:) Tj
+0 -18 Td
+(1. Government ID verification prior to seat assignment) Tj
+0 -18 Td
+(2. Facial recognition and biometric check-in) Tj
+0 -18 Td
+(3. Periodic automated identity checks during assessments) Tj
+0 -18 Td
+(4. Locked-down content-aware testing workstations) Tj
+0 -18 Td
+() Tj
+0 -18 Td
+(Data Protection:) Tj
+0 -18 Td
+(All assessment records and candidate reports are encrypted in transit) Tj
+0 -18 Td
+(and at rest with strict role-based employer access controls.) Tj
+0 -18 Td
+() Tj
+0 -18 Td
+(Note: This is a dummy placeholder document for demonstration.) Tj
+0 -18 Td
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1136
+%%EOF
